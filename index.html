@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '813375481747231');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=813375481747231&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+
+<!-- TikTok Pixel Code -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject = t;
+  var ttq = w[t] = w[t] || [];
+  ttq.methods = ["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];
+  ttq.setAndDefer = function(t,e){
+    t[e]=function(){
+      t.push([e].concat(Array.prototype.slice.call(arguments,0)))
+    }
+  };
+  for(var i=0;i<ttq.methods.length;i++){
+    ttq.setAndDefer(ttq,ttq.methods[i]);
+  }
+  ttq.load = function(e,n){
+    var i="https://analytics.tiktok.com/i18n/pixel/events.js";
+    ttq._i=ttq._i||{};
+    ttq._i[e]=[];
+    ttq._i[e]._u=i;
+    ttq._t=ttq._t||{};
+    ttq._t[e]=+new Date;
+    ttq._o=ttq._o||{};
+    ttq._o[e]=n||{};
+    n=document.createElement("script");
+    n.type="text/javascript";
+    n.async=!0;
+    n.src=i+"?sdkid="+e+"&lib="+t;
+    e=document.getElementsByTagName("script")[0];
+    e.parentNode.insertBefore(n,e);
+  };
+
+  ttq.load('D426HGBC77UA61AHKGG0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- End TikTok Pixel Code -->
+
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Покер-рум онлайн</title>
+
+<meta
+name="description"
+content="Онлайн покер-рум з простим входом. Підключення та підтримка через Telegram."
+/>
+
+<style>
+
+:root{
+--bg:#07111f;
+--bg-2:#0d1b2f;
+--card:rgba(255,255,255,0.08);
+--card-border:rgba(255,255,255,0.14);
+--text:#f6f8fb;
+--muted:#b8c3d6;
+--accent:#2aabee;
+--accent-2:#6fd3ff;
+--glow:rgba(42,171,238,0.35);
+--shadow:0 20px 60px rgba(0,0,0,0.45);
+--radius:24px;
+}
+
+*{box-sizing:border-box;}
+
+html,body{
+margin:0;
+min-height:100%;
+font-family:Inter, -apple-system, BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+color:var(--text);
+background:
+radial-gradient(circle at 20% 20%, rgba(42,171,238,0.18), transparent 28%),
+radial-gradient(circle at 80% 30%, rgba(111,211,255,0.12), transparent 24%),
+linear-gradient(135deg, var(--bg) 0%, #081524 45%, var(--bg-2) 100%);
+overflow-x:hidden;
+}
+
+body{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:32px 18px;
+}
+
+.shell{
+width:100%;
+max-width:760px;
+}
+
+.hero{
+position:relative;
+overflow:hidden;
+padding:56px 34px 30px;
+border-radius:var(--radius);
+background:
+linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04)),
+linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+border:1px solid var(--card-border);
+box-shadow:var(--shadow);
+backdrop-filter:blur(18px);
+text-align:center;
+}
+
+.badge{
+display:inline-flex;
+align-items:center;
+gap:10px;
+padding:10px 16px;
+margin-bottom:24px;
+border-radius:999px;
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.12);
+color:#dce8f8;
+font-size:14px;
+}
+
+.badge-dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:linear-gradient(180deg,#7ee0ff,#2aabee);
+box-shadow:0 0 16px rgba(42,171,238,0.8);
+}
+
+h1{
+margin:0;
+font-size:clamp(34px,7vw,68px);
+line-height:1.02;
+letter-spacing:-0.04em;
+font-weight:800;
+}
+
+.accent{
+display:block;
+background:linear-gradient(180deg,#ffffff 0%,#ccecff 100%);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
+.lead{
+max-width:620px;
+margin:20px auto 0;
+font-size:18px;
+line-height:1.65;
+color:var(--muted);
+}
+
+.cta-wrap{
+margin-top:34px;
+display:flex;
+justify-content:center;
+}
+
+.cta{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+min-width:260px;
+padding:18px 30px;
+border-radius:16px;
+background:linear-gradient(180deg,var(--accent-2) 0%,var(--accent) 100%);
+color:#fff;
+text-decoration:none;
+font-size:18px;
+font-weight:800;
+box-shadow:0 16px 34px var(--glow);
+transition:transform .22s ease;
+}
+
+.cta:hover{
+transform:translateY(-2px);
+}
+
+.meta{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap;
+margin-top:22px;
+color:#aeb9ca;
+font-size:14px;
+}
+
+.meta span{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:8px 12px;
+border-radius:999px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.meta i{
+width:6px;
+height:6px;
+border-radius:50%;
+background:#7ddcff;
+}
+
+.footer{
+margin-top:16px;
+text-align:center;
+color:#8693a7;
+font-size:12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="shell">
+
+<section class="hero">
+
+<div class="badge">
+<span class="badge-dot"></span>
+<span>Покер-рум онлайн</span>
+</div>
+
+<h1>
+<span class="accent">Покер-рум онлайн</span>
+для гри
+</h1>
+
+<p class="lead">
+Онлайн покер-рум з простим входом.
+Підключення та підтримка через Telegram.
+</p>
+
+<div class="cta-wrap">
+<a class="cta" href="https://t.me/+fdWUAplzySo4MjRi" target="_blank" rel="noopener noreferrer">
+Почати
+</a>
+</div>
+
+<div class="meta">
+<span><i></i> Простий доступ</span>
+<span><i></i> Онлайн формат</span>
+<span><i></i> Через Telegram</span>
+</div>
+
+</section>
+
+<div class="footer">
+<strong>18+</strong> Грайте відповідально
+</div>
+
+</main>
+
+</body>
+</html>
